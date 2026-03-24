@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F5F5F5">
+
+    <!-- Input -->
+    <EditText
+        android:id="@+id/editTextText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ingrese cantidad a convertir"
+        android:background="#00ACC1"
+        android:textColor="#000"
+        android:textColorHint="#333"
+        android:padding="12dp"
+        android:inputType="numberDecimal"/>
+
+    <!-- Opciones -->
+    <RadioGroup
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="#FFEB3B"
+        android:padding="20dp"
+        android:layout_marginTop="30dp"
+        android:layout_gravity="center">
+
+        <RadioButton
+            android:id="@+id/radio0"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="A soles"
+            android:checked="true"/>
+
+        <RadioButton
+            android:id="@+id/radio1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="A dólares"/>
+    </RadioGroup>
+
+    <!-- Botón -->
+    <Button
+        android:id="@+id/bntConvertir"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Calcular"
+        android:layout_gravity="center"
+        android:layout_marginTop="40dp"
+        android:backgroundTint="#673AB7"
+        android:textColor="#FFFFFF"
+        android:onClick="miClicManejador"/>
+
+</LinearLayout>
